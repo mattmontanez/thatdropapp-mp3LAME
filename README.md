@@ -23,8 +23,3 @@ Why this repo exists:
 - This public repository provides the exact source corresponding to that
   shipped helper build, including local modifications.
 
-Build note:
-- The app currently bundles a separately built `lame` executable at
-  `That Drop App/Helpers/lame`.
-- For each public app release that ships a new helper build, create a matching
-  tag in this repository so users can map the app release to the exact source.
